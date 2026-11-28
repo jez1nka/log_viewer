@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+.ninja_*
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.user
+*.pro.user
+
+# Compiled files
+*.o
+*.a
+*.dylib
+*.app
+
+# Temporary files
+*.log
